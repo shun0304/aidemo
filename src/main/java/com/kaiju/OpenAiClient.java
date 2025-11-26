@@ -8,7 +8,7 @@ import java.util.HashMap;
 import java.util.Map;
 
 public class OpenAiClient {
-    private static final String API_KEY = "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";
+    private static final String API_KEY = "sk-proj-test";
     private static final MediaType JSON_MEDIA_TYPE = MediaType.parse("application/json; charset=utf-8");
     private static final String API_URL = "https://api.openai.com/v1/chat/completions";
 
